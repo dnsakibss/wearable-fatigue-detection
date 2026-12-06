@@ -12,3 +12,5 @@ Thumbs.db
 
 # Trained model binaries (large/regenerable - remove this line if you want to keep them tracked)
 *.pkl
+firmware/**/secrets.h
+ml/data/
